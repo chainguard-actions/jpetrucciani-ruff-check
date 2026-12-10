@@ -1,6 +1,11 @@
 {
   "owner": "jpetrucciani",
   "repo": "ruff-check",
-  "version": "",
-  "url": "https://github.com/jpetrucciani/ruff-check"
+  "version": "0.17.7",
+  "commit_sha": "95b8e5152e5be9801be30d54dd441e8cff387bb7",
+  "url": "https://github.com/jpetrucciani/ruff-check",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
